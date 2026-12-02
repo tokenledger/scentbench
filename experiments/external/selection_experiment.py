@@ -6,7 +6,7 @@ The claim under test is not "prompts matter" but the operational one:
     choosing each model's prompt intervention on development data beats any single
     fixed prompt on untouched test data.
 
-Protocol (fixed in paper/preregistration/PRIMARY_METRIC.md before scoring):
+Protocol, fixed before scoring:
   - items split dev/test 50/50 by md5(id), stratified by subset
   - per-model variant chosen on DEV only, by overall_acc on the balanced union
   - reported on TEST against two baselines that must BOTH be beaten:

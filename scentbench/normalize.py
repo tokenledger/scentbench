@@ -12,7 +12,7 @@ Design principles
 * Confidence gating: community vote aggregates (season, daypart, longevity,
   sillage) are only treated as ground-truth-bearing when the number of
   supporting votes clears an explicit threshold. This keeps the benchmark
-  honest about label reliability (see handout "Dataset-specific opportunity").
+  honest about label reliability.
 """
 from __future__ import annotations
 

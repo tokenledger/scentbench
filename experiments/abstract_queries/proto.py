@@ -404,7 +404,7 @@ EXCL_PHRASES: dict[str, dict] = {
                           phrasings={"train": ["no rose", "rose-free"], "test": ["not rosy at all"]}),
 }
 
-# Derived concepts. PUBLISHED in the system prompt as a glossary (see design doc).
+# Derived concepts. Published in the system prompt as a glossary.
 # Explicit pair renders the definition literally.
 CONCEPTS: dict[str, dict] = {
     "under_the_radar": dict(ext=dict(max_people=150),

@@ -15,8 +15,8 @@ import modal
 
 APP = modal.App("scentbench")
 
-# Qwen3 dense family (2025): a clean single-recipe size sweep that maps onto the
-# handout's targets (0.6/1.7/4/8B) with 14B as a larger same-family control.
+# Qwen3 dense family (2025): a single-recipe size sweep over 0.6/1.7/4/8B, with 14B as a
+# larger same-family control.
 MODELS = {
     "0.6B": ("Qwen/Qwen3-0.6B", 0.60),
     "1.7B": ("Qwen/Qwen3-1.7B", 1.72),

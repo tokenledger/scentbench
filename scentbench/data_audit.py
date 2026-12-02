@@ -1,6 +1,6 @@
-"""Deliverable #1: dataset audit.
+"""Catalog audit.
 
-Produces `results/data_audit.json` and `paper/data_audit.md` with exact row
+Produces `results/data_audit.json` and `results/data_audit.md` with exact row
 count, schema, missingness, field coverage, vote reliability distribution, and a
 statement of which benchmark task families can be deterministically generated.
 
@@ -19,12 +19,12 @@ from .normalize import MIN_PEOPLE_FOR_VOTES, SEASONS, DAYPARTS
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_JSON = ROOT / "results" / "data_audit.json"
-OUT_MD = ROOT / "paper" / "data_audit.md"
+OUT_MD = ROOT / "results" / "data_audit.md"
 
 LICENSE = "CC-BY-NC-SA-4.0"
 SOURCE = "Fragrantica community catalog, scraped by 'Le Decanteur' (Kaggle: ledecanteur/fragrantica-perfumes)"
 
-ALL_COLS = [  # full raw schema (from SCHEMA.md / CSV header)
+ALL_COLS = [  # full raw schema (CSV header)
     "id", "slug", "name", "brand", "year", "collection", "gender", "url",
     "rating_avg", "vote_count", "rating_b1", "rating_b2", "rating_b3", "rating_b4", "rating_b5",
     "longevity_avg", "longevity_b1", "longevity_b2", "longevity_b3", "longevity_b4", "longevity_b5",

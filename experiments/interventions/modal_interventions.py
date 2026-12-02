@@ -25,7 +25,7 @@ Usage (repo root):
   modal run experiments/interventions/modal_interventions.py::main --exp verify_only --models 0.6B --per-level 3   # smoke
   # second task seed (generate locally, upload, run the plain tool condition = the "control" arm of verify_only
   # on all levels with the published 8-turn cap):
-  #   PYTHONHASHSEED=0 .venv/bin/python -m scentbench.tasks --per-level 40 --seed 1 --out experiments/interventions/tasks_seed1.jsonl
+  #   PYTHONHASHSEED=0 python -m scentbench.tasks --per-level 40 --seed 1 --out experiments/interventions/tasks_seed1.jsonl
   #   modal volume put scentbench-data experiments/interventions/tasks_seed1.jsonl tasks_seed1.jsonl
   #   modal run experiments/interventions/modal_interventions.py::main --exp forced_first --models "0.6B,1.7B" \
   #        --tasks-path /data/tasks_seed1.jsonl --tag seed1
@@ -167,9 +167,8 @@ def make_verify_only_env_cls():
 # so nothing outside the edited span changes and scentbench/ is never touched.
 #
 # Note on variant `no_id_exemplar`: the prompt's answer example is {"id":<int>}, a type slot,
-# not a literal integer. 0.6B fills it with the invented constant 1234567890 (see
-# analysis/make_figures.py:885-892). The variant therefore rewrites the slot; there is no
-# literal to delete.
+# not a literal integer. 0.6B fills it with the invented constant 1234567890. The variant
+# therefore rewrites the slot; there is no literal to delete.
 # --------------------------------------------------------------------------
 def _sys_parts():
     from scentbench.agent import TOOL_SYS, PROTOCOL, _compact_tools

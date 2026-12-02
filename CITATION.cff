@@ -19,6 +19,7 @@ preferred-citation:
     name: "IEEE"
   # doi: to be added when assigned
 # license: to be added once chosen (see LICENSE_PENDING.md)
-# repository-code: to be added once this repository is published
+repository-code: "https://github.com/tokenledger/scentbench"
 # The evaluation suite, prompts, schemas, per-episode results and traces are a separate
-# Hugging Face dataset release (revision tag `icicip2027`); see README.md.
+# Hugging Face dataset release at revision tag `icicip2027`:
+# https://huggingface.co/datasets/tokenledger/scentbench
