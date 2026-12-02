@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "ScentBench: code for 'Diagnosing Tool-Use Failures in Small Language Models'"
+type: software
+authors:
+  - family-names: "Aluguvelly"
+    given-names: "Avinash Goutham"
+    affiliation: "The University of Texas at Austin"
+preferred-citation:
+  type: conference-paper
+  title: "Diagnosing Tool-Use Failures in Small Language Models: Separating the Decision to Call from the Ability to Call"
+  authors:
+    - family-names: "Aluguvelly"
+      given-names: "Avinash Goutham"
+      affiliation: "The University of Texas at Austin"
+  collection-title: "Proceedings of the IEEE International Conference on Intelligent Control and Information Processing (ICICIP)"
+  year: 2027
+  publisher:
+    name: "IEEE"
+  # doi: to be added when assigned
+# license: to be added once chosen (see LICENSE_PENDING.md)
+# repository-code: to be added once this repository is published
+# The evaluation suite, prompts, schemas, per-episode results and traces are a separate
+# Hugging Face dataset release (revision tag `icicip2027`); see README.md.

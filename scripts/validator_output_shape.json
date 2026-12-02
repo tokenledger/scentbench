@@ -1,0 +1,61 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "task_id",
+    "verdict",
+    "findings",
+    "one_line"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "ok",
+        "minor",
+        "major"
+      ],
+      "description": "major = a correct model could be scored wrong, or the pair means different things. minor = awkward but not scoring-relevant. ok = no issue."
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "detail",
+          "quote"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "uncovered_reading",
+              "overbroad_reading",
+              "pair_mismatch",
+              "canonical_mismatch",
+              "unnatural_phrasing",
+              "trivially_solvable",
+              "other"
+            ]
+          },
+          "detail": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string",
+            "description": "the exact span of prompt or readings at fault"
+          }
+        }
+      }
+    },
+    "one_line": {
+      "type": "string",
+      "description": "single sentence summary"
+    }
+  }
+}

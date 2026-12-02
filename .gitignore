@@ -1,0 +1,34 @@
+# virtualenvs
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# upstream Kaggle catalog — CC-BY-NC-SA-4.0, obtain from source, do not redistribute
+data/raw/perfumes.csv
+data/raw/perfumes.jsonl
+data/raw/*.zst
+data/raw/*.png
+data/processed/
+
+# BFCL upstream data: fetch with experiments/external/fetch_bfcl.sh (Apache-2.0, not redistributed)
+data/bfcl/
+
+# the published Hugging Face dataset, if downloaded into the repository root
+hf_data/
+results/
+
+# run outputs
+experiments/interventions/out/
+experiments/interventions/out_smoke/
+experiments/verify_only/withheld_stats.csv
+*.log
+
+# build artifacts
+build/
+dist/
+*.egg-info/
+
+# macOS / editor cruft
+.DS_Store
+**/.DS_Store
